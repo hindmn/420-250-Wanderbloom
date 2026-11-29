@@ -52,7 +52,7 @@ public class Present : MonoBehaviour
 
     public void Disappear()
     {
-        spriteRenderer.enabled = false;
+        //spriteRenderer.enabled = false;
         Destroy(gameObject, sparklesSound.length);
     }
 
