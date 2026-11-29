@@ -42,7 +42,7 @@ public class Present : MonoBehaviour
     private void PlaySparkles()
     {
         sparkles.transform.SetParent(null);
-        sparkles.Play();
+        //sparkles.Play();
     }
 
     private void PlaySparklesSound()
